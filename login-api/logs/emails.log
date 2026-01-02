@@ -1,0 +1,9 @@
+[2025-12-31 13:08:19] TYPE: Verification    | TO: chalij68@gmail.com             | STATUS: SUCCESS    | IP: ::1             | DETAILS: Attempt 1
+[2025-12-31 13:19:00] TYPE: Verification    | TO: kojocodeur@gmail.com           | STATUS: SUCCESS    | IP: ::1             | DETAILS: Attempt 1
+[2025-12-31 13:25:42] TYPE: Verification    | TO: chalij68@gmail.com             | STATUS: SUCCESS    | IP: ::1             | DETAILS: Attempt 1
+[2025-12-31 13:31:07] TYPE: Verification    | TO: chalij68@gmail.com             | STATUS: SUCCESS    | IP: ::1             | DETAILS: Attempt 1
+[2025-12-31 13:52:06] TYPE: Verification    | TO: kojocodeur@gmail.com           | STATUS: FAILED     | IP: ::1             | DETAILS: Attempt 1 - SMTP Error
+[2025-12-31 13:52:08] TYPE: Verification    | TO: kojocodeur@gmail.com           | STATUS: FAILED     | IP: ::1             | DETAILS: Attempt 2 - SMTP Error
+[2025-12-31 13:52:12] TYPE: Verification    | TO: kojocodeur@gmail.com           | STATUS: FAILED     | IP: ::1             | DETAILS: Attempt 3 - SMTP Error
+[2025-12-31 14:02:23] TYPE: Verification    | TO: kojocodeur@gmail.com           | STATUS: SUCCESS    | IP: ::1             | DETAILS: Attempt 1
+[2026-01-01 22:37:04] TYPE: Verification    | TO: chalij68@gmail.com             | STATUS: SUCCESS    | IP: ::1             | DETAILS: Attempt 1
