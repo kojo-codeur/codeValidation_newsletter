@@ -34,10 +34,10 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['update_profile'])) {
             $current_user['username'] = $new_username;
             $current_user['newsletter_subscribed'] = $newsletter;
             
-            $success_message = "✅ Profil mis à jour avec succès !";
+            $success_message = "Profil mis à jour avec succès !";
             
         } catch (PDOException $e) {
-            $error_message = "❌ Erreur : " . $e->getMessage();
+            $error_message = "Erreur : " . $e->getMessage();
         }
     }
 }
@@ -174,14 +174,14 @@ elseif ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['send_newsletter'])
                     file_put_contents('newsletter_errors.log', date('Y-m-d H:i:s') . " - " . implode("\n", $errors) . "\n", FILE_APPEND);
                 }
             } else {
-                $error_message = "❌ Échec de l'envoi de la newsletter à tous les destinataires. Vérifiez la configuration email.";
+                $error_message = "Échec de l'envoi de la newsletter à tous les destinataires. Vérifiez la configuration email.";
                 if (!empty($errors)) {
                     $error_message .= "<br><small>" . implode("<br>", array_slice($errors, 0, 5)) . "</small>";
                 }
             }
             
         } else {
-            $error_message = "❌ Aucun destinataire trouvé pour cette catégorie";
+            $error_message = "Aucun destinataire trouvé pour cette catégorie";
         }
     }
 }
@@ -1770,4 +1770,5 @@ $system_info = [
         });
     </script>
 </body>
+
 </html>
